@@ -13,7 +13,7 @@ readme = "README.md"
 default-run = "stremio-service"
 
 [package.metadata.server]
-version = "v4.25.2"
+version = "v4.25.3"
 
 [features]
 default = []

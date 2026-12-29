@@ -15,7 +15,7 @@ server_source_template='{
 }'
 echo "$server_source_template" | sed "s|{server_file_url}|$server_file_url|" | sed "s|{sha256_checksum}|$sha256_checksum|" > $cwd/server-source.json
 
-sed -e 's/usr/app/g' -e 's/com.stremio.service/com.stremio.Service/g' resources/com.stremio.service.desktop > $cwd/$pkg_id.desktop
+sed -e 's/com.stremio.service/com.stremio.Service/g' resources/com.stremio.service.desktop > $cwd/$pkg_id.desktop
 
 flatpak-builder --repo=$cwd/repo --force-clean $cwd/build $cwd/$pkg_id.json
 flatpak build-bundle $cwd/repo $cwd/$pkg_id.flatpak $pkg_id
